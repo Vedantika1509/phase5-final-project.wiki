@@ -5,7 +5,7 @@ My Movie Plan is an frontend online movie ticket booking web application with a 
 
 [Overview](#anchorOverview)
 
-## <a id="anchortext" />Background of prj
+## <a id="anchortext" />Overview
 
 ## <a name="anchortext" />Header text
 
