@@ -11,9 +11,9 @@ People are becoming very busy with their schedule and have no time to go shoppin
 So we are trying to help people by building them one of the online shopping websites where they can purchase movies, and can have their piece of entertainment on the go, without going to any of the multiplexes. Now people can purchase movies online from our website called MMP which means My movie plan. This website features latest and the most popular movies in the world and bring them to the palm of your hand.
 
 *Contents*
-<details><summary>Does work</summary>
+<details open><summary><a href="https://hello.ca">link text</a></summary>
 
-[hi](https://hello.ca)
+Works!
 
 </details>
 
