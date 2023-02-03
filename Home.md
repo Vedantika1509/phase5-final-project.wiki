@@ -3,6 +3,6 @@
 
 My Movie Plan is an frontend online movie ticket booking web application with a rich and user friendlly.
 
-[vedantika](#anchorvedantika)
+[vedantika](veda.md#anchorvedantika)
 
 
