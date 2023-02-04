@@ -80,7 +80,8 @@ Experience a seamless payment process
 
 Receive a booking summary page once the payment is complete.
 
-**Support:-**
+## <a name="anchortext" />Support
+
 For Any help contact to our helpline number.
 Helpline no:-180012345
 
