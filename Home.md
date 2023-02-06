@@ -13,6 +13,8 @@ My Movie Plan is an frontend online movie ticket booking web application with a 
 
 [Working](#Working)
 
+[Support](#support)
+
 ## <a id="anchortext" />Overview
 
 There are many website in the world that are interested in the in investing in the E-Commerce website because people are more interested in these kinds of websites now a days.
