@@ -3,17 +3,17 @@
 My Movie Plan is an frontend online movie ticket booking web application with a rich and user-friendly interface developed using Angular framework.
 
 
-### [overview](#Overview)
+[overview](#Overview)
 
-### [Background](#Background)
+[Background](#Background)
 
-### [Features](#Features)
+[Features](#Features)
 
-### [Requirements](#Requirements)
+[Requirements](#Requirements)
 
-### [Working](#Working)
+[Working](#Working)
 
-### [Support](#support)
+#[Support](#support)
 
 ## <a id="anchortext" />Overview
 
